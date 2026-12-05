@@ -1,0 +1,22 @@
+# Tested with Python 3.11-3.13 (CI) on 2026-12-05.
+# Web
+Flask==3.1.3
+Flask-SQLAlchemy==3.1.1
+Flask-Migrate==4.1.0
+SQLAlchemy==2.1.10
+alembic==1.20.1
+psycopg[binary]==3.3.9
+python-dotenv==1.2.4
+gunicorn==27.0.1
+fpdf2==2.9.0
+
+# Speech emotion model
+tensorflow-cpu==2.22.0 ; sys_platform != "darwin"
+tensorflow==2.22.0 ; sys_platform == "darwin"
+keras==3.16.0
+librosa==1.0.1
+noisereduce==3.0.3
+numpy==2.5.5
+
+# Optional: speech-to-text in the PDF report (ENABLE_TRANSCRIPTION=1)
+SpeechRecognition==3.18.0
